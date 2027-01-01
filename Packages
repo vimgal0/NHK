@@ -8,6 +8,7 @@ Depends: firmware (>= 17.0), firmware (<< 18.0), mobilesubstrate, preferenceload
 Architecture: iphoneos-arm64e
 Version: 1.1.3
 Installed-Size: 3204
+Icon: https://vimgal0.github.io/vimgal.NHK/icons/ShakeParty.png
 Filename: debs/local.shakeparty_1.1.3_iphoneos-arm64e.deb
 Size: 885702
 MD5Sum: b5b5247ad2e84b0ca29ecede1b4d45c9
