@@ -1,0 +1,230 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "tintColor": "#5276DB",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Русский",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Встряхни свой экран «Домой»",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Одно встряхивание запускает музыку и вращение иконок вокруг собственных осей. В центре появляется выбранное фото. Встряхни iPhone ещё раз, чтобы остановить эффект."
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemSize": "{177,384}",
+          "itemCornerRadius": 18,
+          "screenshots": [
+            {
+              "url": "https://vimgal0.github.io/NHK/depictions/ShakeParty/home.jpg",
+              "accessibilityText": "Повернувшиеся иконки и чёрная эмблема в центре экрана"
+            },
+            {
+              "url": "https://vimgal0.github.io/NHK/depictions/ShakeParty/settings.jpg",
+              "accessibilityText": "Настройки чувствительности, скорости и изображения"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Настрой под себя",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Открой **Настройки → ShakeParty**. Твик включён по умолчанию. Здесь можно отключить его или изменить чувствительность к встряхиванию.\n\n**Иконки и фото** вращаются независимо. Для каждого можно выбрать направление и скорость от 0,25 до 5 оборотов в секунду или выключить вращение. По умолчанию один оборот занимает 4 секунды, вращение фото выключено.\n\n**Изображение.** Выбери PNG, JPEG или HEIC до 64 МБ. Настрой ширину от 10 до 90 % экрана и непрозрачность.\n\n**Музыка.** Импортируй MP3, M4A или WAV до 100 МБ. Прослушай трек, отрегулируй громкость и включи повтор. Стандартные фото и музыку можно вернуть по отдельности."
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Попробуй без встряхивания",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Нажми **«Предпросмотр эффекта»** и вернись на экран «Домой» в течение 15 секунд. Эффект продлится 5 секунд. Сброс настроек сохраняет импортированные файлы."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Совместимость",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "iOS",
+          "text": "17.x"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "RootHide",
+          "text": "iphoneos-arm64e"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Для RootHide Relaxin с ElleKit и PreferenceLoader. Целевая конфигурация — iPhone 15 Pro с iOS 17.1. Интерфейс настроек на русском языке."
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Автор",
+          "text": "vimgal0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Версия",
+          "text": "1.1.3"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "English",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Give your Home Screen a shake",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Shake your iPhone to start the music and set each icon spinning in place. Your chosen image appears in the center. Shake again to stop."
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemSize": "{177,384}",
+          "itemCornerRadius": 18,
+          "screenshots": [
+            {
+              "url": "https://vimgal0.github.io/NHK/depictions/ShakeParty/home.jpg",
+              "accessibilityText": "Rotated icons with a black emblem in the center"
+            },
+            {
+              "url": "https://vimgal0.github.io/NHK/depictions/ShakeParty/settings.jpg",
+              "accessibilityText": "Shake sensitivity, rotation speed and image settings"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Make it yours",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Open **Settings → ShakeParty** to turn the tweak off or adjust shake sensitivity. It’s enabled by default.\n\n**Icons and photo** rotate independently. Choose clockwise or counterclockwise, set each speed from 0.25 to 5 turns per second, or switch either rotation off. The default is one turn every four seconds. Photo rotation starts off.\n\n**Image.** Choose a PNG, JPEG or HEIC up to 64 MB. Adjust opacity and set the width to 10–90% of the screen.\n\n**Music.** Import an MP3, M4A or WAV up to 100 MB. Preview your track, adjust the volume and toggle looping. Restore the built-in image and music separately."
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Try it without shaking",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Tap **Предпросмотр эффекта** and return to the Home Screen within 15 seconds for a five-second preview. Resetting preferences keeps your imported files."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Compatibility",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "iOS",
+          "text": "17.x"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "RootHide",
+          "text": "iphoneos-arm64e"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "For RootHide Relaxin with ElleKit and PreferenceLoader. Target device: iPhone 15 Pro on iOS 17.1. The settings panel is in Russian."
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Author",
+          "text": "vimgal0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.1.3"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "История · Log",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.1.3",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Стандартные фото и музыка встроены в библиотеку твика. SpringBoard читает их из памяти.\n\nSpringBoard now loads the built-in image and music directly from the tweak library."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.1.2",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Добавлены встроенные файлы и возврат к ним. Обновлены запуск звука и регулировка громкости. Начальная скорость снижена до 0,25 оборота в секунду.\n\nAdded default media and restore controls. Updated playback and volume handling. Default speed is now 0.25 turns per second."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.1.1",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Твик включён по умолчанию. Обновлена регистрация панели настроек.\n\nEnabled by default. Updated Settings registration."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.1.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Добавлены панель настроек, выбор фото и импорт музыки.\n\nAdded a Settings panel, photo selection and music import."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.1",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Вращение иконок по встряхиванию.\n\nShake to spin Home Screen icons."
+        }
+      ]
+    }
+  ]
+}
