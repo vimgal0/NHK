@@ -1,0 +1,25 @@
+Origin: vimgal.NHK
+Label: vimgal.NHK
+Suite: stable
+Codename: stable
+Version: 1.0
+Date: Fri, 01 Jan 2027 19:04:26 GMT
+Architectures: iphoneos-arm64e
+Components: main
+Description: Tweaks from the eighth wonder of vibe coding.
+MD5Sum:
+ cd701f2502c5fa5c8261b731e8166460 700 Packages
+ 754ce9c13178d1bcab3f619c9d81dfff 473 Packages.gz
+ a68c8b8f0ec5002b09bbea8a9266b321 526 Packages.bz2
+SHA1:
+ 65d97d3913448fa30e2cd0bbca1aa3e2fadb66ef 700 Packages
+ ff108f282fe7f866254a801aa949ed88e303716b 473 Packages.gz
+ 9da3c75b60de83ff301d803050cbba5a8e78ab9a 526 Packages.bz2
+SHA256:
+ c07e47627d0393903381351973430a074397a52dc002b7c99601025b9c284384 700 Packages
+ 0415e586f2bd24f43f53cc53afd316c2a4dab925372a4bd56790058d8ead61ad 473 Packages.gz
+ e70af4c7818f828df0a7d301831b1c68b32b8d48ab9787d6a95842047d0a1cd9 526 Packages.bz2
+SHA512:
+ 9e5df2eb2af8874e609e4a8810ed7957f5506f4c77f3b58dc415a631400604099f901b19024277a1d2b09ee40315d84f201bd3726b7d13a0c15476d79b390145 700 Packages
+ 61426e13d92a711f1abfe7fe8da74a92477eac392a5fd78699c3b107ee72f842826f95285eceebb4271a356de5011bbd169965bb7afb2a2c8e8cc92ae5dfe404 473 Packages.gz
+ 5fe539f04e0e3e20d66de690468649d7317c9aafc80dfb2bc7abc876e5d3fafcab49a4e6de2c38b790b69c96182de7e7f2d19a17d084f763c53762d0dec220ea 526 Packages.bz2
