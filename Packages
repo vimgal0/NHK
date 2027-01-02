@@ -10,7 +10,7 @@ Version: 1.1.3
 Installed-Size: 3204
 Icon: https://vimgal0.github.io/NHK/icons/ShakeParty.png
 SileoDepiction: https://vimgal0.github.io/NHK/depictions/ShakeParty/1.1.3.json
-Filename: debs/local.shakeparty_1.1.3_iphoneos-arm64e.deb
+Filename: https://nhk-downloads.vimgal-discord0w0.workers.dev/debs/local.shakeparty_1.1.3_iphoneos-arm64e.deb
 Size: 885702
 MD5Sum: b5b5247ad2e84b0ca29ecede1b4d45c9
 SHA1: a73777deb6af0e01d745e88d3c59e2637debdc7e
@@ -29,7 +29,7 @@ Version: 1.1.3
 Installed-Size: 6928
 Icon: https://vimgal0.github.io/NHK/icons/ChargeParty.png
 SileoDepiction: https://vimgal0.github.io/NHK/depictions/ChargeParty/1.1.3.json
-Filename: debs/com.vimgal0.chargeparty_1.1.3_iphoneos-arm64e.deb
+Filename: https://nhk-downloads.vimgal-discord0w0.workers.dev/debs/com.vimgal0.chargeparty_1.1.3_iphoneos-arm64e.deb
 Size: 2154782
 MD5Sum: a1797b81f9bc5b6148b9c2deb824aced
 SHA1: 669a14812f65f53963ba906a461546221ed67463
